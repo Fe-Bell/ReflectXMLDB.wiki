@@ -1,4 +1,3 @@
-# Get started
 Download ReflectXMLDB from our [nuget](https://www.nuget.org/packages/ReflectXMLDB/) links.
 
 ReflectXMLDB offers the traditional Get, Insert, Remove and Update item(s) capabilities commonly present in other database frameworks. Also, it provides a more low level interface with the database files generated, such as the ability to Export and Import the database files to .db files, which are compressed versions of the workspace.
